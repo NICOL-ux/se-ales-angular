@@ -1,0 +1,21 @@
+<h1 class="text-3xl font-bold underline bg-red-500">
+  Hello world!
+</h1>
+
+<h1>
+    {{price()}}
+</h1>
+<h1>
+    {{quantity()}}
+</h1>
+
+<h1 class="bg-amber-400">{{total()}}</h1>
+<button (click)="increseQuantity()">+</button>
+<button (click)="decreaseQuantity()">-</button>
+
+
+<h1 class="bg-red-500">Count {{count()}}</h1>
+<button (click)="increseCount()">+</button>
+<button (click)="decreaseCount()">-</button>
+
+<router-outlet></router-outlet>
